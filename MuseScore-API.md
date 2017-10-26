@@ -181,6 +181,8 @@ Time signature.
 
 ## Types
 
+Defined in [scoreElement.cpp](https://github.com/musescore/MuseScore/blob/ad066ac6e167f53384766c6d0e12483e27563921/libmscore/scoreElement.cpp#L25)
+
 type|index
 ----|-----
 Element.INVALID|0
