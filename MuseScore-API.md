@@ -2,12 +2,17 @@ The [MuseScore API documentation for plugin development](https://musescore.org/e
 
 # global namespace
 
-* newElement(element: Element)
+qmlplugin.cpp
+
+* newElement(elementType: int)
   * `newElement(Element.MEASURE);`
   * `newElement(Element.TIMESIG);`
 * Element
   * types: [ElementType](https://github.com/musescore/MuseScore/blob/ad066ac6e167f53384766c6d0e12483e27563921/libmscore/types.h#L25)
+* curScore: Ms:Score - currently active score
 * newScore(name: string, instrument: string, measures: int)
+* writeScore(score: Ms::Score, path: string, extension: string): boolean
+* readScore(path: string, noninteractive: boolean=false): Ms::Score
 
 # Ms::Score
 
