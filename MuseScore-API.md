@@ -143,36 +143,36 @@ The [MuseScore API documentation for plugin development](https://musescore.org/e
 * track: number (int)
 * voice: number (int)
 
-* # Ms::TimeSig
+# Ms::TimeSig
 
-* Time signature.
+Time signature.
 
-* Debug: _name: function
-* Debug: bbox: object (QRectF)
-* Debug: clone: function
-* Debug: color: object
-* Debug: denominator: number (int)
-* Debug: denominatorStretch: number
-* Debug: denominatorString: string 
-* Debug: generated: boolean
-* Debug: groups: undefined
-* Debug: numerator: number (int)
-* Debug: numeratorStretch: number
-* Debug: numeratorString: string
-* Debug: objectName: string
-* Debug: objectNameChanged: function
-* Debug: pagePos: object (QPointF)
-* Debug: parent: object
-* Debug: placement: number
-* Debug: pos: object (QPointF)
-* Debug: selected: boolean
-* Debug: setSig(numerator, denominator): function
-* Debug: setSig: function
-* Debug: showCourtesySig: boolean
-* Debug: spatium: number (float)
-* Debug: subtypeName: function
-* Debug: track: number (int)
-* Debug: type: number (int)
-* Debug: userName: function
-* Debug: userOff: object (QPointF
-* Debug: visible: boolean
+* _name: function
+* bbox: object (QRectF)
+* clone: function
+* color: object
+* denominator: number (int)
+* denominatorStretch: number
+* denominatorString: string 
+* generated: boolean
+* groups: undefined
+* numerator: number (int)
+* numeratorStretch: number
+* numeratorString: string
+* objectName: string
+* objectNameChanged: function
+* pagePos: object (QPointF)
+* parent: object
+* placement: number
+* pos: object (QPointF)
+* selected: boolean
+* setSig(numerator, denominator): function
+* setSig: function
+* showCourtesySig: boolean
+* spatium: number (float)
+* subtypeName: function
+* track: number (int)
+* type: number (int)
+* userName: function
+* userOff: object (QPointF
+* visible: boolean
