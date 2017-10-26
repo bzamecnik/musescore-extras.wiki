@@ -1,8 +1,18 @@
 The [MuseScore API documentation for plugin development](https://musescore.org/en/plugin-development/introduction) seem really outdated (~5 years old) and not in sync with the current MuseScore application (2.1.0). Let's try to document the current state here.
 
+# global namespace
+
+* newElement(element: Element)
+  * `newElement(Element.MEASURE);`
+  * `newElement(Element.TIMESIG);`
+* Element
+  * types: [ElementType](https://github.com/musescore/MuseScore/blob/ad066ac6e167f53384766c6d0e12483e27563921/libmscore/types.h#L25)
+* newScore(name: string, instrument: string, measures: int)
+
 # Ms::Score
 
-* addText: function
+* addText(field: string, value: string): function
+  * eg. `score.addText("title", "Foo Title");`
 * appendMeasures(count): function
   * appends given number of empty measures at the end of score
 * appendPart: function
@@ -16,8 +26,8 @@ The [MuseScore API documentation for plugin development](https://musescore.org/e
 * extractLyrics: function
 * firstMeasure: object (Ms::Measure)
 * firstMeasureMM: object (Ms::Measure)
-* firstSegment: function
-* firstSegment: function
+* firstSegment: function (Ms::Segment)
+* firstSegment: function (Ms::Segment)
 * harmonyCount: number (int)
 * hasHarmonies: boolean
 * hasLyrics: boolean
@@ -28,10 +38,10 @@ The [MuseScore API documentation for plugin development](https://musescore.org/e
 * lyricCount: number (int)
 * metaTag: function
 * name: string
-* newCursor: function
+* newCursor: function (Ms::Cursor)
 * nmeasures: number (int) - number of measures
 * npages: number(int)
-* nstaves: number (int) - number of staves with voices
+* nstaves: number (int) - number of staves (plural of staff) with voices
 * ntracks: number (int)
 * objectName: string
 * objectNameChanged: function
@@ -105,3 +115,64 @@ The [MuseScore API documentation for plugin development](https://musescore.org/e
 * userName: function
 * userOff: object (QPointF)
 * visible: boolean
+
+# Ms::Cursor
+
+* add: function
+* addNote: function
+* element: object
+* filter: number (int)
+* keySignature: number (int)
+* measure: object (Ms::Measure)
+* next: function
+* nextMeasure: function (Ms::Measure)
+* objectName: string
+* objectNameChanged: function
+* rewind(type: int): function
+  * type=0 - rewind to start of score
+  * type=1 - rewind to start of selection
+  * type=2 - rewind to end of selection
+* score: object (Ms::Score)
+* segment: object (Ms::Segment)
+* setDuration: function
+* staffIdx: number (int)
+* tempo: number (float)
+* tick: number (int)
+* time: number 
+* timeSignature: object (Ms::TimeSig)
+* track: number (int)
+* voice: number (int)
+
+* # Ms::TimeSig
+
+* Time signature.
+
+* Debug: _name: function
+* Debug: bbox: object (QRectF)
+* Debug: clone: function
+* Debug: color: object
+* Debug: denominator: number (int)
+* Debug: denominatorStretch: number
+* Debug: denominatorString: string 
+* Debug: generated: boolean
+* Debug: groups: undefined
+* Debug: numerator: number (int)
+* Debug: numeratorStretch: number
+* Debug: numeratorString: string
+* Debug: objectName: string
+* Debug: objectNameChanged: function
+* Debug: pagePos: object (QPointF)
+* Debug: parent: object
+* Debug: placement: number
+* Debug: pos: object (QPointF)
+* Debug: selected: boolean
+* Debug: setSig(numerator, denominator): function
+* Debug: setSig: function
+* Debug: showCourtesySig: boolean
+* Debug: spatium: number (float)
+* Debug: subtypeName: function
+* Debug: track: number (int)
+* Debug: type: number (int)
+* Debug: userName: function
+* Debug: userOff: object (QPointF
+* Debug: visible: boolean
