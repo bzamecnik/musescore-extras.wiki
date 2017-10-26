@@ -12,7 +12,7 @@ qmlplugin.cpp
 * curScore: Ms:Score - currently active score
 * newScore(name: string, instrument: string, measures: int)
 * writeScore(score: Ms::Score, path: string, extension: string): boolean
-* readScore(path: string, noninteractive: boolean=false): Ms::Score
+* readScore(path: string): Ms::Score
 
 # Ms::Score
 
